@@ -132,5 +132,5 @@ Changes land as commits in the toxicwind/ranch repo. The vendored npm app is nev
 
 - Mesh overview: `projects/mesh/README.md`
 - Keeper serve path: `keeper/README.md`
-- Fleet knowledgebase: `docs/fleet-knowledgebase.md`
+- Fleet knowledgebase: `control-plane/product/fleet/knowledgebase.md`
 - Upstream MCP project this was merged from: Lizzard-Solutions/browserless-mcp
